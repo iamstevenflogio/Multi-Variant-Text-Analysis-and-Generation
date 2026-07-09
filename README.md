@@ -4,7 +4,7 @@ This project explores **three NLP approaches** on a large YouTube comments datas
 
 ## Project Overview
 
-The dataset was loaded from `youtube_comments.csv`, cleaned by removing empty text entries, and reduced to 99,998 valid comments with the columns `id`, `author`, and `text`.[1] Weak supervision was used to auto-label comments into three categories, producing 21,538 nostalgia labels, 3,132 views labels, and 8,332 korea labels before splitting the data into 79,998 training rows, 10,000 validation rows, and 10,000 test rows.[1]
+The dataset was loaded from a personally scraped `youtube_comments.csv`, cleaned by removing empty text entries, and reduced to 99,998 valid comments with the columns `id`, `author`, and `text`.[1] Weak supervision was used to auto-label comments into three categories, producing 21,538 nostalgia labels, 3,132 views labels, and 8,332 korea labels before splitting the data into 79,998 training rows, 10,000 validation rows, and 10,000 test rows.[1]
 
 ## Objectives
 
